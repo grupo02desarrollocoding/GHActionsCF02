@@ -6,3 +6,7 @@ jobs:
     steps:
       - name: Print variable 
         run: echo ${{ secrets.TOKE_SECRET}}
+      - name: setup
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
